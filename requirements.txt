@@ -1,0 +1,5 @@
+streamlit
+numpy
+scipy
+scikit-image
+pillow>=10.1
